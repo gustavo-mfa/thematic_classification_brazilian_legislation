@@ -8,7 +8,7 @@ TF-IDF + SVM linear, BERTimbau ajustado e uma **triagem em dois estágios**
 SVM). Avaliação em dois protocolos: split aleatório estratificado e split
 temporal (treina até 2021, testa 2022–2026).
 
-Artigo completo: [`artigo.pdf`](artigo.pdf).
+Artigo completo: [`gustavo-aquino-data-science.pdf`](gustavo-aquino-data-science.pdf).
 
 | Modelo | Aleatório: acc / F1-macro | Temporal: acc / F1-macro | Uso do BERT |
 |---|---|---|---|
