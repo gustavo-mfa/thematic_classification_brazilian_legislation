@@ -1,0 +1,46 @@
+{
+  "gerado_em": "2026-07-12T08:01:54",
+  "script": "v4_revised/train_classifier.py",
+  "dataset": {
+    "arquivo": "dataset_temas_v4.csv",
+    "sha256": "f24ec4da543281b4d0eef58a66c409c04c1416e7f9b4fb398c4ae099c9502969",
+    "exemplos_usados": 94766,
+    "classes": 28
+  },
+  "parametros": {
+    "min_por_classe": 20,
+    "test_size": 0.2,
+    "semente": 42,
+    "cv_folds": 5,
+    "vetorizador": "TfidfVectorizer(1-2gram, strip_accents, sublinear_tf, min_df=2)"
+  },
+  "validacao_cruzada_f1_macro": {
+    "LinearSVC": {
+      "media": 0.820955918341306,
+      "desvio": 0.002125631580522464
+    },
+    "LogisticRegression": {
+      "media": 0.796789191579858,
+      "desvio": 0.0030714721560537884
+    },
+    "ComplementNB": {
+      "media": 0.793592156562872,
+      "desvio": 0.00226084987130246
+    }
+  },
+  "modelo_vencedor": "LinearSVC",
+  "metricas_teste": {
+    "acuracia": 0.8554922443811332,
+    "acuracia_balanceada": 0.8357218655323422,
+    "f1_macro": 0.8253996220594699,
+    "f1_ponderado": 0.8551697519496672
+  },
+  "ambiente": {
+    "python": "3.14.6",
+    "pandas": "3.0.3",
+    "numpy": "2.5.0",
+    "sklearn": "1.9.0",
+    "joblib": "1.5.3",
+    "requests": "2.32.5"
+  }
+}

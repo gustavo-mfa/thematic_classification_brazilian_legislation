@@ -1,0 +1,76 @@
+Ano 2001: 2460 proposições de tema único.
+Ano 2002: 3308 proposições de tema único.
+Ano 2003: 5562 proposições de tema único.
+Ano 2004: 3461 proposições de tema único.
+Ano 2005: 4330 proposições de tema único.
+Ano 2006: 5681 proposições de tema único.
+Ano 2007: 7738 proposições de tema único.
+Ano 2008: 6798 proposições de tema único.
+Ano 2009: 6749 proposições de tema único.
+Ano 2010: 3872 proposições de tema único.
+Ano 2011: 7594 proposições de tema único.
+Ano 2012: 4376 proposições de tema único.
+Ano 2013: 5906 proposições de tema único.
+Ano 2014: 2800 proposições de tema único.
+Ano 2015: 6949 proposições de tema único.
+Ano 2016: 3526 proposições de tema único.
+Ano 2017: 4167 proposições de tema único.
+Ano 2018: 2275 proposições de tema único.
+Ano 2019: 6229 proposições de tema único.
+Ano 2020: 1763 proposições de tema único.
+Ano 2021: 3461 proposições de tema único.
+Ano 2022: 2277 proposições de tema único.
+Ano 2023: 3715 proposições de tema único.
+Ano 2024: 5243 proposições de tema único.
+Ano 2025: 5079 proposições de tema único.
+Ano 2026: 1614 proposições de tema único.
+
+Total ingerido: 116933 linhas.
+
+[ementa_vazia] 116933 -> 116927 (-6): remove linhas sem ementa
+[id_duplicado] 116927 -> 116927 (-0): remove ids repetidos entre arquivos anuais
+[ementa_lixo] 116927 -> 116859 (-68): ementas curtas demais (<20 chars ou <3 palavras) ou sem conteúdo alfabético (placeholders tipo 'p')
+[ementa_gigante] 116859 -> 116754 (-105): ementas com mais de 2000 caracteres (percentil ~99,9: listas em lote de dezenas de atos, rótulo único não confiável)
+[boilerplate_outorga] 116754 -> 100504 (-16250): atos administrativos de outorga/renovação de concessão de radiodifusão (texto de template; inflavam Comunicações a ~6,9x a mediana das classes). Distribuição por tipo: {'PDC': 8284, 'TVR': 3894, 'PDL': 2737, 'MSC': 1198, 'INC': 47, 'PL': 38, 'RIC': 35, 'SBT': 8}
+[texto_conflitante] 100504 -> 99063 (-1441): mesmo texto de ementa com temas DIFERENTES em proposições distintas: rótulo irreconciliável, todas as ocorrências removidas
+[texto_duplicado] 99063 -> 95087 (-3976): texto idêntico (normalizado) com o mesmo tema: mantém 1 ocorrência (evita vazamento treino/teste e contagem dupla)
+[temas_excluidos] 95087 -> 94766 (-321): temas removidos por curadoria semântica (ver provenance.json): {'Direito e Justiça': 259, 'Direito Constitucional': 59, 'Ciências Sociais e Humanas': 3}
+[ano_invalido] 746 linhas com ano==0 (substitutivos SBT) marcadas como ano ausente (não removidas).
+
+Dataset final: 94766 proposições, 28 temas.
+Razão maior/menor classe: 31.8x (Saúde 12111 / Turismo 381)
+Transformadas em lei: 26.
+
+Distribuição final por tema:
+tema
+Saúde                                          12111
+Educação                                        9899
+Administração Pública                           9257
+Viação, Transporte e Mobilidade                 5285
+Economia                                        4342
+Trabalho e Emprego                              4276
+Cidades e Desenvolvimento Urbano                4272
+Finanças Públicas e Orçamento                   4046
+Direitos Humanos e Minorias                     3987
+Defesa e Segurança                              3752
+Energia, Recursos Hídricos e Minerais           3451
+Direito Penal e Processual Penal                3338
+Comunicações                                    2888
+Meio Ambiente e Desenvolvimento Sustentável     2679
+Agricultura, Pecuária, Pesca e Extrativismo     2621
+Previdência e Assistência Social                2400
+Direito Civil e Processual Civil                2115
+Homenagens e Datas Comemorativas                2084
+Esporte e Lazer                                 1981
+Indústria, Comércio e Serviços                  1664
+Estrutura Fundiária                             1501
+Relações Internacionais e Comércio Exterior     1359
+Processo Legislativo e Atuação Parlamentar      1315
+Política, Partidos e Eleições                   1262
+Arte, Cultura e Religião                        1239
+Direito e Defesa do Consumidor                   738
+Ciência, Tecnologia e Inovação                   523
+Turismo                                          381
+
+Exportado para C:\Faculdade\Mestrado\DataScience\trabalho-final\v4_revised\data\dataset_temas_v4.csv.
+Proveniência salva em C:\Faculdade\Mestrado\DataScience\trabalho-final\v4_revised\data\provenance.json.

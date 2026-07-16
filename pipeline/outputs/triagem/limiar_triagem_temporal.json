@@ -1,0 +1,10 @@
+{
+  "limiar": 0.95,
+  "alvo": 0.95,
+  "cv_folds": 5,
+  "semente": 42,
+  "temporal": true,
+  "frac_escalada_treino": 0.3268895921505828,
+  "acuracia_aceitos_treino": 0.9530597987198127,
+  "acuracia_escalados_treino": 0.608398133748056
+}

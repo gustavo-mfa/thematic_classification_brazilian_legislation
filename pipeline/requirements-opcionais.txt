@@ -1,0 +1,9 @@
+# Dependências OPCIONAIS, além de requirements.txt:
+#  - torch/transformers: inferência do BERT e triagem (CPU basta) e fine-tune
+#    (GPU/Colab -- lá o torch vem com CUDA, versões podem diferir; as versões
+#    efetivamente usadas ficam registradas na proveniência de cada artefato).
+#  - matplotlib: analise/gerar_figuras.py.
+# Versões usadas na geração dos artefatos de referência (CPU, Python 3.14.6):
+torch==2.12.1
+transformers==5.12.1
+matplotlib==3.11.0

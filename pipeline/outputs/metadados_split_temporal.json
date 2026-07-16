@@ -1,0 +1,56 @@
+{
+  "gerado_em": "2026-07-14T16:11:45",
+  "script": "v4_revised/avaliar_split_temporal.py",
+  "dataset_sha256": "f24ec4da543281b4d0eef58a66c409c04c1416e7f9b4fb398c4ae099c9502969",
+  "parametros": {
+    "ano_corte": 2021,
+    "min_por_classe": 20,
+    "modelo": "LinearSVC (arquitetura vencedora do split aleatório, sem nova seleção)"
+  },
+  "tamanhos": {
+    "treino": 78681,
+    "teste": 15339,
+    "linhas_sem_ano_excluidas": 746
+  },
+  "metricas_teste_temporal": {
+    "acuracia": 0.8901492926527153,
+    "acuracia_balanceada": 0.8365293133617088,
+    "f1_macro": 0.8207327285049126,
+    "f1_ponderado": 0.8897411026622711
+  },
+  "metricas_por_ano": {
+    "2022": {
+      "n": 2056,
+      "acuracia": 0.9129377431906615,
+      "f1_macro": 0.8194071055024698
+    },
+    "2023": {
+      "n": 3355,
+      "acuracia": 0.8706408345752608,
+      "f1_macro": 0.7927850799002546
+    },
+    "2024": {
+      "n": 4413,
+      "acuracia": 0.8624518468162248,
+      "f1_macro": 0.7889990919754419
+    },
+    "2025": {
+      "n": 4380,
+      "acuracia": 0.91324200913242,
+      "f1_macro": 0.8173941940313394
+    },
+    "2026": {
+      "n": 1135,
+      "acuracia": 0.9251101321585903,
+      "f1_macro": 0.8307223281675238
+    }
+  },
+  "ambiente": {
+    "python": "3.14.6",
+    "pandas": "3.0.3",
+    "numpy": "2.5.0",
+    "sklearn": "1.9.0",
+    "joblib": "1.5.3",
+    "requests": "2.32.5"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "limiar": 0.85,
+  "alvo": 0.95,
+  "cv_folds": 5,
+  "semente": 42,
+  "frac_escalada_treino": 0.27974463145676143,
+  "acuracia_aceitos_treino": 0.9504615046516739,
+  "acuracia_escalados_treino": 0.5927008675971331
+}

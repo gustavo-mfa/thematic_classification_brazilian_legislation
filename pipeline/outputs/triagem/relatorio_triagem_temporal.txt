@@ -1,0 +1,56 @@
+Teste (temporal (teste 2022-2026)): 15339 exemplos | limiar calibrado: 0.95
+
+Estágio 1 (SVM) em todo o teste...
+SVM sozinho: acurácia 0.8901 | F1-macro 0.8207
+
+Árbitro (BERT, CPU) em 6297 casos com margem < 1.25 (41.1% do teste)...
+
+=== Resultado oficial (limiar calibrado) ===
+Escalonados: 28.8% dos casos
+Triagem: acurácia 0.9029 | F1-macro 0.8401
+  (SVM sozinho neste mesmo teste: 0.8901 / 0.8207; BERT sozinho: ver outputs/modelo_transformer_temporal/training_report.txt)
+Só nos escalonados: SVM 0.6778 -> árbitro 0.7222
+
+                                             precision    recall  f1-score   support
+
+                      Administração Pública      0.903     0.718     0.800      1261
+Agricultura, Pecuária, Pesca e Extrativismo      0.970     0.972     0.971      1482
+                   Arte, Cultura e Religião      0.843     0.965     0.900       201
+           Cidades e Desenvolvimento Urbano      0.518     0.370     0.432       270
+             Ciência, Tecnologia e Inovação      0.651     0.700     0.675        40
+                               Comunicações      0.914     0.914     0.914       304
+                         Defesa e Segurança      0.872     0.913     0.892       805
+           Direito Civil e Processual Civil      0.911     0.899     0.905       317
+           Direito Penal e Processual Penal      0.959     0.954     0.957       612
+             Direito e Defesa do Consumidor      0.767     0.836     0.800        67
+                Direitos Humanos e Minorias      0.810     0.945     0.872       869
+                                   Economia      0.387     0.541     0.451       159
+                                   Educação      0.929     0.965     0.947      1212
+      Energia, Recursos Hídricos e Minerais      0.928     0.918     0.923       636
+                            Esporte e Lazer      0.962     0.943     0.952       244
+                        Estrutura Fundiária      0.661     0.907     0.765        43
+              Finanças Públicas e Orçamento      0.728     0.809     0.767       335
+           Homenagens e Datas Comemorativas      0.985     0.957     0.971       469
+             Indústria, Comércio e Serviços      0.460     0.511     0.484        90
+Meio Ambiente e Desenvolvimento Sustentável      0.816     0.892     0.852       437
+              Política, Partidos e Eleições      0.894     0.894     0.894       123
+           Previdência e Assistência Social      0.834     0.938     0.883       290
+ Processo Legislativo e Atuação Parlamentar      0.991     0.956     0.973       227
+Relações Internacionais e Comércio Exterior      0.802     0.890     0.844       155
+                                      Saúde      0.978     0.975     0.977      3212
+                         Trabalho e Emprego      0.903     0.887     0.895       485
+                                    Turismo      0.885     0.958     0.920        48
+            Viação, Transporte e Mobilidade      0.962     0.858     0.907       946
+
+                                   accuracy                          0.903     15339
+                                  macro avg      0.829     0.857     0.840     15339
+                               weighted avg      0.906     0.903     0.903     15339
+
+=== Sensibilidade ao limiar ===
+ limiar | escalados |  acurácia |  F1-macro
+   0.25 |      8.4% |    0.9018 |    0.8371
+   0.50 |     15.3% |    0.9029 |    0.8394
+   0.75 |     22.1% |    0.9033 |    0.8410
+   0.95 |     28.8% |    0.9029 |    0.8401 <- calibrado
+   1.00 |     30.5% |    0.9025 |    0.8394
+   1.25 |     41.1% |    0.9021 |    0.8403

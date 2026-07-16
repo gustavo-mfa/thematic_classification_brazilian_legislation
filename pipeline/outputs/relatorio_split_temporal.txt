@@ -1,0 +1,62 @@
+Dataset: C:\Faculdade\Mestrado\DataScience\trabalho-final\v4_revised\data\dataset_temas_v4.csv (SHA-256 f24ec4da5432...)
+Split temporal: treino ano <= 2021 (78681 ex.) | teste ano > 2021 (15339 ex.) | 746 linhas sem ano excluídas
+Classes: 28 (mesmo filtro min_por_classe=20 do split aleatório)
+
+=== Avaliação no teste temporal (anos futuros ao treino) ===
+Acurácia:             0.8901
+Acurácia balanceada:  0.8365
+F1-macro:             0.8207
+F1-ponderado:         0.8897
+
+                                             precision    recall  f1-score   support
+
+                      Administração Pública      0.862     0.700     0.773      1261
+Agricultura, Pecuária, Pesca e Extrativismo      0.971     0.963     0.967      1482
+                   Arte, Cultura e Religião      0.866     0.930     0.897       201
+           Cidades e Desenvolvimento Urbano      0.538     0.337     0.415       270
+             Ciência, Tecnologia e Inovação      0.639     0.575     0.605        40
+                               Comunicações      0.894     0.918     0.906       304
+                         Defesa e Segurança      0.827     0.883     0.854       805
+           Direito Civil e Processual Civil      0.928     0.890     0.908       317
+           Direito Penal e Processual Penal      0.946     0.943     0.944       612
+             Direito e Defesa do Consumidor      0.740     0.851     0.792        67
+                Direitos Humanos e Minorias      0.785     0.922     0.848       869
+                                   Economia      0.369     0.560     0.445       159
+                                   Educação      0.919     0.965     0.942      1212
+      Energia, Recursos Hídricos e Minerais      0.917     0.907     0.912       636
+                            Esporte e Lazer      0.945     0.922     0.934       244
+                        Estrutura Fundiária      0.594     0.884     0.710        43
+              Finanças Públicas e Orçamento      0.709     0.764     0.736       335
+           Homenagens e Datas Comemorativas      0.957     0.940     0.948       469
+             Indústria, Comércio e Serviços      0.404     0.467     0.433        90
+Meio Ambiente e Desenvolvimento Sustentável      0.830     0.886     0.857       437
+              Política, Partidos e Eleições      0.896     0.837     0.866       123
+           Previdência e Assistência Social      0.871     0.907     0.889       290
+ Processo Legislativo e Atuação Parlamentar      0.977     0.938     0.957       227
+Relações Internacionais e Comércio Exterior      0.739     0.858     0.794       155
+                                      Saúde      0.974     0.970     0.972      3212
+                         Trabalho e Emprego      0.899     0.862     0.880       485
+                                    Turismo      0.825     0.979     0.895        48
+            Viação, Transporte e Mobilidade      0.945     0.865     0.903       946
+
+                                   accuracy                          0.890     15339
+                                  macro avg      0.813     0.837     0.821     15339
+                               weighted avg      0.894     0.890     0.890     15339
+
+=== Desempenho por ano de teste ===
+  ano |      n |  acurácia |  F1-macro
+ 2022 |   2056 |    0.9129 |    0.8194
+ 2023 |   3355 |    0.8706 |    0.7928
+ 2024 |   4413 |    0.8625 |    0.7890
+ 2025 |   4380 |    0.9132 |    0.8174
+ 2026 |   1135 |    0.9251 |    0.8307
+
+=== Maiores mudanças de prevalência (p.p., treino -> teste) ===
+   +9.68  Saúde  (11.26% -> 20.94%)
+   +8.21  Agricultura, Pecuária, Pesca e Extrativismo  (1.45% -> 9.66%)
+   -4.24  Economia  (5.28% -> 1.04%)
+   -3.31  Cidades e Desenvolvimento Urbano  (5.07% -> 1.76%)
+   -3.08  Educação  (10.99% -> 7.90%)
+   -2.50  Finanças Públicas e Orçamento  (4.68% -> 2.18%)
+   -1.86  Administração Pública  (10.09% -> 8.22%)
+   +1.74  Direitos Humanos e Minorias  (3.93% -> 5.67%)

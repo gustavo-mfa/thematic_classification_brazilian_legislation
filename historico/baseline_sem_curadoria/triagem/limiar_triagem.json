@@ -1,0 +1,7 @@
+{
+  "limiar": 0.75,
+  "alvo": 0.95,
+  "frac_escalada_treino": 0.21311966131773907,
+  "acuracia_aceitos_treino": 0.9513341666213793,
+  "acuracia_escalados_treino": 0.5581640331075997
+}

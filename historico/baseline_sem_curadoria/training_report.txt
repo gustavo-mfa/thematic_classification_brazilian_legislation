@@ -1,0 +1,54 @@
+Dataset: 116924 exemplos, 30 classes.
+Classes descartadas (< 20 exemplos): {'Ciências Sociais e Humanas': np.int64(3)}
+Treino: 93539 | Teste: 23385
+
+=== Validação cruzada (5 folds, F1-macro) ===
+LinearSVC            F1-macro = 0.7872 (+/- 0.0032)
+LogisticRegression   F1-macro = 0.7629 (+/- 0.0031)
+ComplementNB         F1-macro = 0.7543 (+/- 0.0055)
+
+Melhor candidato: LinearSVC
+
+=== Avaliação no conjunto de teste ===
+Acurácia: 0.8679
+F1-macro: 0.7871
+F1-ponderado: 0.8675
+
+                                             precision    recall  f1-score   support
+
+                      Administração Pública      0.805     0.720     0.760      1981
+Agricultura, Pecuária, Pesca e Extrativismo      0.861     0.879     0.870       552
+                   Arte, Cultura e Religião      0.765     0.797     0.780       261
+           Cidades e Desenvolvimento Urbano      0.827     0.769     0.797       902
+             Ciência, Tecnologia e Inovação      0.562     0.738     0.638       122
+                               Comunicações      0.988     0.976     0.982      3875
+                         Defesa e Segurança      0.792     0.811     0.801       793
+           Direito Civil e Processual Civil      0.843     0.860     0.852       451
+                     Direito Constitucional      0.357     0.385     0.370        13
+           Direito Penal e Processual Penal      0.922     0.931     0.926       723
+             Direito e Defesa do Consumidor      0.574     0.627     0.599       161
+                          Direito e Justiça      0.207     0.111     0.145        54
+                Direitos Humanos e Minorias      0.820     0.794     0.807       868
+                                   Economia      0.733     0.708     0.720       905
+                                   Educação      0.951     0.959     0.955      2048
+      Energia, Recursos Hídricos e Minerais      0.851     0.921     0.885       720
+                            Esporte e Lazer      0.931     0.922     0.926       410
+                        Estrutura Fundiária      0.759     0.767     0.763       313
+              Finanças Públicas e Orçamento      0.817     0.849     0.833       870
+           Homenagens e Datas Comemorativas      0.835     0.914     0.873       443
+             Indústria, Comércio e Serviços      0.528     0.553     0.540       369
+Meio Ambiente e Desenvolvimento Sustentável      0.846     0.868     0.857       562
+              Política, Partidos e Eleições      0.798     0.919     0.854       271
+           Previdência e Assistência Social      0.833     0.872     0.852       499
+ Processo Legislativo e Atuação Parlamentar      0.829     0.877     0.853       277
+Relações Internacionais e Comércio Exterior      0.827     0.896     0.860       278
+                                      Saúde      0.957     0.933     0.945      2529
+                         Trabalho e Emprego      0.874     0.887     0.880       928
+                                    Turismo      0.869     0.849     0.859        86
+            Viação, Transporte e Mobilidade      0.810     0.849     0.829      1121
+
+                                   accuracy                          0.868     23385
+                                  macro avg      0.779     0.798     0.787     23385
+                               weighted avg      0.868     0.868     0.868     23385
+
+Modelo salvo em C:\Faculdade\Mestrado\DataScience\trabalho-final\v2_camara\modelo_tema.joblib

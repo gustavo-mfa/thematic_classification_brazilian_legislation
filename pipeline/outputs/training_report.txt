@@ -1,0 +1,72 @@
+Dataset: 94766 exemplos, 28 classes (SHA-256 f24ec4da5432...).
+Classe majoritária: Saúde (12111); minoritária: Turismo (381); razão 31.8x.
+Treino: 75812 | Teste: 18954 (estratificado, semente 42)
+
+=== Validação cruzada (5 folds estratificados embaralhados, F1-macro) ===
+LinearSVC            F1-macro = 0.8210 (+/- 0.0021)
+LogisticRegression   F1-macro = 0.7968 (+/- 0.0031)
+ComplementNB         F1-macro = 0.7936 (+/- 0.0023)
+
+Melhor candidato: LinearSVC
+
+=== Avaliação no conjunto de teste ===
+Acurácia:             0.8555
+Acurácia balanceada:  0.8357
+F1-macro:             0.8254
+F1-ponderado:         0.8552
+
+                                             precision    recall  f1-score   support
+
+                      Administração Pública      0.827     0.708     0.763      1852
+Agricultura, Pecuária, Pesca e Extrativismo      0.870     0.882     0.876       524
+                   Arte, Cultura e Religião      0.783     0.758     0.770       248
+           Cidades e Desenvolvimento Urbano      0.861     0.796     0.827       854
+             Ciência, Tecnologia e Inovação      0.664     0.714     0.688       105
+                               Comunicações      0.879     0.903     0.891       578
+                         Defesa e Segurança      0.780     0.804     0.792       750
+           Direito Civil e Processual Civil      0.869     0.879     0.874       423
+           Direito Penal e Processual Penal      0.924     0.915     0.919       668
+             Direito e Defesa do Consumidor      0.595     0.527     0.559       148
+                Direitos Humanos e Minorias      0.814     0.816     0.815       797
+                                   Economia      0.743     0.733     0.738       869
+                                   Educação      0.959     0.961     0.960      1980
+      Energia, Recursos Hídricos e Minerais      0.877     0.923     0.900       690
+                            Esporte e Lazer      0.933     0.912     0.922       396
+                        Estrutura Fundiária      0.785     0.817     0.801       300
+              Finanças Públicas e Orçamento      0.839     0.850     0.845       809
+           Homenagens e Datas Comemorativas      0.806     0.906     0.853       417
+             Indústria, Comércio e Serviços      0.513     0.583     0.546       333
+Meio Ambiente e Desenvolvimento Sustentável      0.836     0.875     0.855       536
+              Política, Partidos e Eleições      0.790     0.897     0.840       252
+           Previdência e Assistência Social      0.850     0.894     0.871       480
+ Processo Legislativo e Atuação Parlamentar      0.798     0.886     0.840       263
+Relações Internacionais e Comércio Exterior      0.811     0.897     0.852       272
+                                      Saúde      0.959     0.940     0.949      2422
+                         Trabalho e Emprego      0.878     0.889     0.883       855
+                                    Turismo      0.805     0.868     0.835        76
+            Viação, Transporte e Mobilidade      0.828     0.868     0.847      1057
+
+                                   accuracy                          0.855     18954
+                                  macro avg      0.817     0.836     0.825     18954
+                               weighted avg      0.857     0.855     0.855     18954
+
+=== Pares (verdadeiro -> previsto) mais confundidos ===
+    94  Cidades e Desenvolvimento Urbano  ->  Viação, Transporte e Mobilidade
+    71  Administração Pública  ->  Economia
+    65  Administração Pública  ->  Defesa e Segurança
+    46  Administração Pública  ->  Política, Partidos e Eleições
+    45  Economia  ->  Administração Pública
+    41  Direito e Defesa do Consumidor  ->  Indústria, Comércio e Serviços
+    41  Finanças Públicas e Orçamento  ->  Economia
+    40  Economia  ->  Finanças Públicas e Orçamento
+    40  Viação, Transporte e Mobilidade  ->  Cidades e Desenvolvimento Urbano
+    34  Administração Pública  ->  Energia, Recursos Hídricos e Minerais
+    33  Administração Pública  ->  Processo Legislativo e Atuação Parlamentar
+    32  Administração Pública  ->  Finanças Públicas e Orçamento
+    31  Administração Pública  ->  Viação, Transporte e Mobilidade
+    30  Indústria, Comércio e Serviços  ->  Direito e Defesa do Consumidor
+    30  Arte, Cultura e Religião  ->  Homenagens e Datas Comemorativas
+
+Matriz de confusão completa em C:\Faculdade\Mestrado\DataScience\trabalho-final\v4_revised\outputs\matriz_confusao.csv
+Modelo salvo em C:\Faculdade\Mestrado\DataScience\trabalho-final\v4_revised\outputs\modelo_tema.joblib
+Metadados/proveniência do modelo em C:\Faculdade\Mestrado\DataScience\trabalho-final\v4_revised\outputs\metadados_modelo.json

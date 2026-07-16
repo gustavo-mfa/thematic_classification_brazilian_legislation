@@ -1,0 +1,60 @@
+Teste: 23385 exemplos | limiar calibrado: 0.75
+
+Estágio 1 (SVM) em todo o teste...
+SVM sozinho: acurácia 0.8679 | F1-macro 0.7871
+
+Árbitro (BERT, CPU) em 4878 casos com margem < 0.75 (20.9% do teste)...
+
+=== Resultado oficial (limiar calibrado) ===
+Escalonados: 20.9% dos casos
+Triagem: acurácia 0.8750 | F1-macro 0.8012
+  (SVM sozinho: 0.8679 / 0.7871; BERT sozinho, do relatório: 0.8670 / 0.7950)
+Só nos escalonados: SVM 0.5570 -> árbitro 0.5910
+
+                                             precision    recall  f1-score   support
+
+                      Administração Pública      0.833     0.717     0.771      1981
+Agricultura, Pecuária, Pesca e Extrativismo      0.871     0.868     0.869       552
+                   Arte, Cultura e Religião      0.803     0.797     0.800       261
+           Cidades e Desenvolvimento Urbano      0.816     0.806     0.811       902
+             Ciência, Tecnologia e Inovação      0.565     0.787     0.658       122
+                               Comunicações      0.992     0.975     0.983      3875
+                         Defesa e Segurança      0.809     0.821     0.815       793
+           Direito Civil e Processual Civil      0.867     0.851     0.859       451
+                     Direito Constitucional      0.385     0.385     0.385        13
+           Direito Penal e Processual Penal      0.922     0.943     0.932       723
+             Direito e Defesa do Consumidor      0.545     0.708     0.616       161
+                          Direito e Justiça      0.314     0.296     0.305        54
+                Direitos Humanos e Minorias      0.839     0.819     0.829       868
+                                   Economia      0.756     0.708     0.731       905
+                                   Educação      0.958     0.967     0.962      2048
+      Energia, Recursos Hídricos e Minerais      0.877     0.929     0.902       720
+                            Esporte e Lazer      0.932     0.939     0.936       410
+                        Estrutura Fundiária      0.766     0.818     0.791       313
+              Finanças Públicas e Orçamento      0.814     0.856     0.835       870
+           Homenagens e Datas Comemorativas      0.834     0.939     0.883       443
+             Indústria, Comércio e Serviços      0.499     0.539     0.518       369
+Meio Ambiente e Desenvolvimento Sustentável      0.859     0.886     0.872       562
+              Política, Partidos e Eleições      0.782     0.937     0.852       271
+           Previdência e Assistência Social      0.841     0.882     0.861       499
+ Processo Legislativo e Atuação Parlamentar      0.837     0.910     0.872       277
+Relações Internacionais e Comércio Exterior      0.818     0.892     0.854       278
+                                      Saúde      0.962     0.932     0.947      2529
+                         Trabalho e Emprego      0.874     0.893     0.883       928
+                                    Turismo      0.871     0.860     0.865        86
+            Viação, Transporte e Mobilidade      0.832     0.844     0.838      1121
+
+                                   accuracy                          0.875     23385
+                                  macro avg      0.789     0.817     0.801     23385
+                               weighted avg      0.877     0.875     0.875     23385
+
+=== Sensibilidade ao limiar ===
+ limiar | escalados |  acurácia |  F1-macro
+   0.10 |      3.4% |    0.8724 |    0.7945
+   0.20 |      6.6% |    0.8750 |    0.7991
+   0.30 |      9.6% |    0.8771 |    0.8028
+   0.40 |     12.2% |    0.8772 |    0.8023
+   0.50 |     14.7% |    0.8767 |    0.8025
+   0.60 |     17.2% |    0.8761 |    0.8019
+   0.70 |     19.7% |    0.8751 |    0.8007
+   0.75 |     20.9% |    0.8750 |    0.8012 <- calibrado
